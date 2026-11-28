@@ -20,13 +20,14 @@ where you keep your scripts.
 /home/user/.local/share/Steam/steamapps/common/Rocksmith2014/
 
 3. Grant
+\
 chmod +x songinit_lite.sh
 
-4. Run script and run it everytime it doesn't detect a song/s
+5. Run script and run it everytime it doesn't detect a song/s
 
-5. (OPTIONAL ADDITIONAL) Script as a keyboard shortcut
+6. (OPTIONAL ADDITIONAL) Script as a keyboard shortcut
 On KDE plasma: Add shortcut keys to run script as manual song enumeration
 Start -> Shortcuts -> + Add New -> Command or Script -> Choose. -> script.sh
 (IN MY CASE) /home/user/Desktop/SONGINIT VER/songinit.sh
 
-6. Bind keys Meta or Ctrl + another key and save it.
+7. Bind keys Meta or Ctrl + another key and save it.
