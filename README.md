@@ -24,7 +24,7 @@ chmod +x songinit_lite.sh
 
 4. Run script and run it everytime it doesn't detect a song/s
 
-5.(OPTIONAL ADDITIONAL) Script as a keyboard shortcut
+5. (OPTIONAL ADDITIONAL) Script as a keyboard shortcut
 
 On KDE plasma: Add shortcut keys to run script as manual song enumeration
 Start -> Shortcuts -> + Add New -> Command or Script -> Choose. -> script.sh
