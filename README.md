@@ -1,11 +1,14 @@
 **Problem**
+\
 RockSniffer 0.6.4 sometimes doesn't detect new song/s in Rocksmith 2014 cdlc folder. 
 
 **Why?**
+\
 Don't know, but I know that changing cdlc folder check sum (doing any storage change)
 will initialize scanning all songs, and in worst case will detect it from third time.
 
 **Solution**
+\
 Simplest solution is to move empty.txt from cdlc folder to game folder and 
 from game folder to cdlc folder with simple bash.sh script, and assign keyboard shortcut
 to it. In my case ctrl/win + *
