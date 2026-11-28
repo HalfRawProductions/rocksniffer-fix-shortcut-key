@@ -29,4 +29,4 @@ On KDE plasma: Add shortcut keys to run script as manual song enumeration
 Start -> Shortcuts -> + Add New -> Command or Script -> Choose. -> script.sh
 (IN MY CASE) /home/user/Desktop/SONGINIT VER/songinit.sh
 
-6.Bind keys Meta or Ctrl + another key and save it.
+6. Bind keys Meta or Ctrl + another key and save it.
