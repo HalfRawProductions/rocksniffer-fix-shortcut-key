@@ -13,9 +13,10 @@ Simplest solution is to move empty.txt from cdlc folder to game folder and
 from game folder to cdlc folder with simple bash.sh script, and assign keyboard shortcut
 to it. In my case ctrl/win + *
 
-# 1. Download and extract SONGINIT (zip or tar.gz) on Desktop or location
-#    where you keep your scripts.
-# 2. Cut-paste _SONGINIT.txt to game folder:
+1. Download and extract SONGINIT (zip or tar.gz) on Desktop or location
+where you keep your scripts.
+
+2. Cut-paste _SONGINIT.txt to game folder:
 /home/user/.local/share/Steam/steamapps/common/Rocksmith2014/
 
 # 3. Grant
