@@ -11,7 +11,7 @@ will initialize scanning all songs, and in worst case will detect it from third 
 \
 Simplest solution is to move empty.txt from cdlc folder to game folder and 
 from game folder to cdlc folder with simple bash.sh script, and assign keyboard shortcut
-to it. In my case ctrl/win + *
+to it. In my case ctrl/meta + *
 
 1. Download and extract SONGINIT (zip or tar.gz) on Desktop or location
 where you keep your scripts.
