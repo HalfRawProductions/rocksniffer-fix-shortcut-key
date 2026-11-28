@@ -23,7 +23,7 @@ where you keep your scripts.
 \
 chmod +x songinit_lite.sh
 
-4. Edit songinit_lite.sh, just chane user to your username 2 times
+4. Edit songinit_lite.sh, just change user to your username 2 times
 
 5. Run script and run it everytime it doesn't detect a song/s.
 
